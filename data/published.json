@@ -1,34 +1,4 @@
 {
- "2026-11-03": {
-  "urls": [
-   "https://doi.org/10.3389/fmats.2026.1961699",
-   "https://doi.org/10.3390/photonics13111020",
-   "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyWGpjVUFZc2I3ckc3c2tnWmJlN21GS21rS1BZMVgxcEJIZzJ5YzN5OTdMempUeDlQMTg5MXJYY3RhdnJLOFdGNzlqcy1XYVlEMEVWMTZjdUR0S01QV3A3MGQ0WmpxT1lUa2hRR3IzY3pNQWNBUGVF?oc=5",
-   "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDeG9zUkhveWxqOTU2VF9HSGkxcGp0VG0zRXo2Y3VVYlJQa3RTYWdPQlVOdUktODR6SnFVaEMyMWo4cG5JQW5paDZKWmZrZXZXTXJKcmREYTAySFRTVTFHd3RqMGFsWHpTbEh1ZUJRRmpwZW5hVm93?oc=5",
-   "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RNjFfcm5VZjR0N085bDhDZUl4bmxvcXdNRGE2c1lscGF1ZU1DRjJ1bzRuTzAxam05amtuRHY1MnZmTWV5UE1TWlZjMUIyWXFMSGRIalI4cTVBV2E5U0ZhZlBFQWV6RjBxencyTmZMWTZBT0ZFOEtWNA?oc=5",
-   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZTV6dXh6Z2VwMTNPbm9DSEppbUNBUXV0dS1pOG9VVjFQZUJ0M3dWS1NiUTd6emtVem51NTFLd0FHQnZVZFpJOHNHMGtPaC1kakJFVFJ0SVJKclRxRjBfUHd2SlpTbDJHODNuc3REOWxEWnZuSHJJRm83MC1WYkJlV2J4NGNRTzQ?oc=5",
-   "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbHlPNnRFRUJ1Qnh5azFRSVRfdmx2YjNXakw0UUFQTTJhM2VLMTlRcERENlRycTFVRWgzNTNZUlpvRklJWFBvSW1BZU5XeUtzTG8zLU5wTWJHOHk1NndIYWJwWjZpWWoxYVBWdFZCVnZVUWR3Q3M4NlI2cTB0Z2N4T2Z6aWIwck03Y09RZmlwYmg?oc=5",
-   "https://news.google.com/rss/articles/CBMipgJBVV95cUxQejNrZkdnMHR4UWlKSkRmdTZaNXh0Sk9Wb2g3Z01PRU5RVzJTMHFaN08tN2JtQVI2MFVZRlJfc1dyXzZCajQwX1lIRmhRY1p4Mk95NFlsb193STI4Yl90Z3ZYdThaOEg5VE1DTmEwMVMwRmZGQ0xPV21vdFNaU0duQWNSbm1kN0paVXRrWExCajI3VzhEdXpvQzFmRHZqOEZZVkN6dThiTGR6cU9hSlZwaUpfLTR6a3pxVXYwRTVMUTJtWkNCMkxEQk1kWnpzSTlRbDN1THY4VDFLRmlSMzNaenVlVVBVemFCeHpJS2RIZ3JBUGhKSDB4R3lvVlFJTVk5eHQwdXkwa1M4NWhHNGhXdkVKaExTYWNRQmJHbUlvNXRRY3Z4NGc?oc=5",
-   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeUtwdHVFeUgzRFNicEhUdGRUcmU5T2l3V21WNEZBWjNFRTRuTDNkTDVRbERWRkhqek9palhSeDZZX1lncFY4aW9sS3hGYXJkODhkcDVvVnFSajhlOWU0ZkY1b1hLSHF3b2FUWmxCc3BlZjlpWFhiWGFSZ0VnUWdKV0lqVVJXLVpiZXg0X0VxV1FNdURFVmU1bHdoZ3NhRjA0dWcxT2VVMUo?oc=5",
-   "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLUduRVJEbk1OV3VicUQzTUJWQ0NFOWUwX0l6NmlJODlCd001QkdDVTl1NFZJdVRXeEpBalhWV2h5TDllZndVazJ3NlpSaUlVQXNnckM2NHRxS3ZJU1V4NklmeEwxdUNibFMxOHRQZUFxM2w5blIzY3NYRllsR3V5ckd3T1RzbnRYNmk0S3I5ZFNiRmdqVzZwZFgzc1FhcWd6VVQ0S1VMR0tvbmRWYURnb2ZqM1JKdw?oc=5",
-   "https://news.google.com/rss/articles/CBMivAFBVV95cUxNajZNSEZITk5ZN3hyNmhvbWFPM2x3UU1FNjB6WW9KVjF6NnhER2VRX2JqcmZpQWFmSmN4YU1Vd09GckROeV92ZWllYXVBVXFHeU10T29rQXU2WXExejd4bW1HZmxCcTdqODdpQ2FzalBvOExpbE1aV2ZybThVT2taN2FXNS00SkNIOGg5YWNJUWw1OTYtNEY2VXdTY0U4aFBaUDlHT1lDdkxiWVVzSlp1YnFjT3BPNmJWY09JLQ?oc=5",
-   "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRWZUb21mOFBONE9MbWJuM3g1Y2FWYk9VSFBGd0p6MVVhMmVETEd6bGxjUkJQQ0FoVEFkamRHLTVQSkZ0dzBZNG5UYkVRM0xsOC1IalRxSXVvdksteEdFaE13dEVQYThFWGRqNGdxSGcxa1dQdXBrZkNyT0dsTzY4UlFuOHhCTWQwSjlLdkowMlY3THVNLVdKVXl1VXBZeHdPYUFyTXBTdUp0ampwV2hXdm9PT1VNcWVLOTMwdS1wVQ?oc=5"
-  ],
-  "titles": [
-   "a scoping review on intelligent computing upon silicon photonics and optical network on chips",
-   "acme solar adds 66 68 mw solar capacity to rajasthan hybrid project",
-   "china bets on renewable energy to gain an ai edge",
-   "cop31 explained why the t rkiye climate summit matters",
-   "egypt signs usd 1 billion world bank financing deal to support economic reforms",
-   "how trump and ai data centers are boosting nuclear power",
-   "machine learning ultrasonic detection of fatigue cracks a physics based simulation study",
-   "new electric car registrations continue to power upwards",
-   "not wind not solar japan s renewable project makes energy from saltwater",
-   "openai to reduce data center power usage during peak demand",
-   "solar and wind power have grown quickly in poland but coal still dominates",
-   "students bring climate action into focus across 70 plus events"
-  ]
- },
  "2026-11-04": {
   "urls": [
    "https://doi.org/10.1109/TAI.2026.3718838",
@@ -393,6 +363,42 @@
    "juniper green energy commissions 108 50 mwp solar component of maharashtra hybrid project",
    "morocco strikes 10 year carbon credit deal with norway to fund renewable energy through 2036",
    "the sustainability of the beef supply chain an ai aided systematic literature review"
+  ]
+ },
+ "2026-11-27": {
+  "urls": [
+   "https://doi.org/10.1021/acsaelm.6c01488",
+   "https://doi.org/10.1117/12.3139481",
+   "https://doi.org/10.1515/cppm-2026-0264",
+   "https://doi.org/10.54327/set2027/v7.i1.371",
+   "https://doi.org/10.55845/21757443",
+   "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQYURLTTBEY1duTVJ4cmlzWVFxWTVnaDRjV1JudDNRNkVWMEtSenUtcmhOX1N5ZFFtSWVuRE1raEdVMmtpb1M3WU5CVWJJSHRqN3hYM1hrTEFybW5SSS1NTzNIdjRLQjh4cWk2UmtqU1hBck1kdkg4dUh6eHlHNG5KSzdTRXpWNDRtMVBUMUNiRWgwMDYweWMxUFE0Q2FtRFlzemRkclVfX3ljNnN0bHlFUzc4SmRCSUE1alVHZEpXdXZXYnlVVUJjQ1NwQ3g3WlFxS0oyRmZjT3FsR21iaFYySzZWM1EzWEdienBYNUpsU1llZHFEdmtwMA?oc=5",
+   "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tR2hzVUY1ZF9CcE1NVUFYUVBZZXNpNWxXUGV4bnJzd01nTlpPQXc2VXV3NnV1eXpmQnBDVnUzb0FqTnNVLXRJVm1PU0d0SThwVV94RGR4eG5fYlN1QTRHSDduMnpYZ3ZQREwwbUpEQQ?oc=5",
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVGRYb3E3bHlLdjRFWm9rMDdhOU13ZW5xWTNyVXVTZGU1YkJTZkpYVHdZZkJhT2hqeXRGUFNJa2ZuWmNXXzhySHczcTZ0WlpWSmxKci1tVS1DUGNZYnFDMTBaVVBMR1Yzcy1OWjJ0SjhuS3pSaXF4UUlSdFpVYWFDZmhGOWVpMjNFdlNmRGVkSUU?oc=5",
+   "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWURUYWJIaG0yLU1lS01uSXFzQ1djWnA4U0dxV1hiREc5a2dPMXUwZlI5M2wtM1h5UlpoaDNlWGZXd1dIUzhrWnBwYzNaaXpJdkF2bF9MdzE5enIwZjA1OTBpQmdnc3B0MUYyOV9fVWFGN2lBQVFIcTdkTms4czYzaXpRX3BHR3lHZ1JaX2JSaU5wLU9JTVotWg?oc=5",
+   "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYmI2ZFRMN1N4MTVpVUdzV2NkellQQkxiQVBqVUJaeHVwOWFjQTBFRkRHYlhVRUdfWFFORjBUSkVfNTVPb2N1cW8wdXRGSXkwYWpRZEdRRVI0SS0tZmg5dXpNdHlDNThnQ0VGOXR6MFdIa2Z4UnBBZDhPSnItb3FaZlVjMUNZRG1IQURfc29BQUpBb3p0Mmt6aVBB?oc=5",
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbUw2RjFxdXZhcHc2QzJ0UGQtd3ZfYkRldlpqTTNiNlFCMU5ia1NVYVc1WURCWlRFSUVqSGpHck54QUoyalQyc2EyNExWN0FEc3BzRS1FSVFkYkxMWk5wNXFyS05FT1NtYjNhNnhwbmstaDZEa2g5RHJneUlZWi1OSGlvY2JVMlVBZVJWUlZnZXdiaGhRVU5sNWg4NURoVkE4Q1pTVTVuWHV5dw?oc=5",
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRGpqVkVfOFdVcDl6M3Q5M3BsVERTTFI4VG94SmJUUHBCdHk3RkJVTFR0Nzg3QkNzbDU1SWpOSDVzRkF4TGZHbDV2TlpjeGxfQmViYThGSGJlWkMzSFNOOE4zek9nY0hjRkM3bXM4WWVmWFpPaHdLQm1HTFIyRWlURlFCNHp3Zy14WWxvYnR1R2thUmU5d0tEcHl2NEVaemdZV1htcWRjemh4ZWltSjJUeGNXREp4Zw?oc=5",
+   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa0pfbDJucm9oel90U2NQaWY0VEUwTFBjWlphZHUzVnA2Z0wxQlBpd3JvRW1wMldIUWpLamtZUUt2aFB4aXhYbTV5M28tSVBzYkNhN0U3ZmUwbGRfTWttS2ZYb1Q5VUlDNF9GY1FobHNFeW5OWkJIa2VTbXp1cDYwYkw3N1k2RmljNXlnOWtvU2hzY0RBSFpTc1FIWGNab3UtRU9iR2x2MnAyVU5OSXVtbG9abGZ3ekhC?oc=5",
+   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeFBFdXhpejBlRU5qMDJpMDc4X2VSRU15VnQ1ZzVNYmZtbXZCQmpoRU9LTi1qRDBZT1hHREo0dUNUbWh4NzhhMm1NVjhWQjFOUmFEalIyZkpCc1gyZFdUM0h2VjNmUVdYVVo2MEd2WnpKLVBuWjd0N2tpWGxNMVlnRFVyWS01eDJuSFpRaWpGeTl0NFRFZXVlalhjQ2wzV3c3ZkdEa1JIaUNtTVdMb09odjlIeWgyOXVqT0JzV3VfTWN5UQ?oc=5",
+   "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTTJEY0Z4a0lZRlEyVVhxSVhIeElySkdGYlEwWTUyRkpBaTRILTRGN2JxdGdGR1pmOVUwRWVVTXBIRmx5SXR6ekxGQlFzR3BkeElFaTBBcUNWLWRMUVZ5S2NHUDNtdWRrZFp2aDQ1b1hVcUZXOWw1cHV2SlF0aEg1dmFFNF9LSFpNbmozODJmUE1sci1wMkk3S0Rrc3VhZTRDQ0JpYjZDRk12WXFYMlVoVGxJbmhybzhFMW1ycDF3cVFzSlhWZW4ydnV1X005eTQ?oc=5"
+  ],
+  "titles": [
+   "after 31 climate summits it is time to reform the cops",
+   "artificial intelligence growth and energy sustainability an illustrative scenario analysis of energy demand and co emissions",
+   "as cop31 stalls countries and companies rally around electrification",
+   "bangkok climate action week 2026",
+   "brain inspired tactile sensing and closed loop hmi based on neuromorphic computing",
+   "charging battery assembly and fleet services are reshaping kenya s electric mobility market",
+   "cleantech solar signs 1 1 gw renewable energy mou in tamil nadu",
+   "climate resilient karnataka preparing cities for the future",
+   "could new sbti standards force corporates to overhaul their clean power claims",
+   "evaluating machine learning driven power and channel adaptation for balancing interference and energy efficiency in multi environment iot communication networks",
+   "generative artificial intelligence career impact and education strategy based on logistic diffusion and multiobjective optimization",
+   "how are nuclear deals with big tech lifting constellation energy nasdaq ceg outlook",
+   "how cop31 fell short on easing access to finance for vulnerable nations",
+   "nonlinear radiative heat transference in a t shaped porous fin saturated with go mos2 h2o hybrid nanofluid effects of temperature dependent thermal conductivity and humidity ratio linearization",
+   "saudi and middle east green initiatives aligning corporate net zero plans with the 2060 target"
   ]
  }
 }
