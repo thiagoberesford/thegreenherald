@@ -1,36 +1,4 @@
 {
- "2026-11-04": {
-  "urls": [
-   "https://doi.org/10.1109/TAI.2026.3718838",
-   "https://doi.org/10.1177/08404704261501131",
-   "https://doi.org/10.3389/frai.2026.1950048",
-   "https://doi.org/10.46632/jame/5/4/1",
-   "https://doi.org/10.46654/zqcb4v17",
-   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZVFwYXZNM3h2bkNjUE11UV9RblViekJaNjdxaDRtOXMxQzBHZzkwV2YtemlER25JandEdVJfUUNnTW9rbVYxb2NfOGhDbmtGd295bXNfZzU0NWg5N3ptWDFucEJfNTJyOURKRW91WnA4MDNwaWdqT3dyTEw5V0RIS08wLW5kZWZMR0dlUDBKUjVMbVZFVjB6empGMlJmcV9PbmYyWHRDZFdrcFhGOWNtdHBELXdYd0FMdXh2LWJiM2Vod2RnZHlEWTJtaXNqdjBo?oc=5",
-   "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZbUhmemxuZnRDQ1huODdlN3J4LW9uSm5WNldlQ1AwamNxbDduQWJBbkJsSHQxSUVVTTFlV0ZkQXdmUUtVSXFHLU1RMlRlU2VZS1ZObVFXR09NTy1Zcm9fTWZjdkJMcnNkMFpMOFlJejV0a2c?oc=5",
-   "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQmhhWVQ5LTlZRUYxaTNiTU5JakZVUmF4LURLaDNwaXFlUEJNeDUwWHM5dHFIblFpZGhCLVNqRnFmbXViNU5WYXZRQ0M0UTVVUjdmUDFFcm5HdTBIUWpSZmN2RGM2T2ZqUmc4MjA3cE1SNjdfTlpPSnlJcjNUakRSZ3VjbGJ0YjRxYmNMclRwS21wcndwdTBjeQ?oc=5",
-   "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWFljQWNzLUFPQVlNZ3VXUi1rc3VIaDFvYjducXU4RkM3eGI2T051OU1BUGNzZ1NjaWFFS1RtOFh6c20yOTdDQjZRbTk3b1BVTl9zVHlMeXg5NUw1NktCQXhXUkxvYXBJQzJxdTdQSVlXby16UzIxTzFyOUl5THd4LXVBaXdKMFlmbmJ4dk9yS3Zod3p1cDJoOVA0Z0NYYTdEeFQ0?oc=5",
-   "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS0lGaXdMYV9DaF9zX1JrNzJGR0NBREozNFBJSU40UHVCMzdIS1BJdkZGYjhEOWFwamdOdmM4OFpqaTlwb2lQRHFnQ3JWalp0LTBUeWY5WWVZaWN2dmUyMHJlblFnSFdJUDRmTV9ScHY2SEowazVfUUlKVXlmQ20wVlp5NnpVZ3p2eHpZNnpiNGk0WDd4R2FPa2Uzc1czWW12VkVZRm4ySQ?oc=5",
-   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVXh3a0VqUlhZOGJ2eVpic0x1LUtmeWFyTmZiTWh2NTlyVHNOUks3dklWcEttUWdOUnVTRDFIdnMxYU9UX21WNUxqQV81X0pFM2NEbHNpVVphaXI0TWR1WThwYjNRWjJpNlJTVVRDZHJXeVBxTGEtSk9WNHdmNUVFUGd2UXltUV9acW5vQUt0eXhFcy02VDRSWjhGLTVXcHhET3VWZS02UG7SAa4BQVVfeXFMTmszVU04ZVpQMVJuZDB6aEZrR0s0dnVWVXNOWEdNb1lpM0lpWkZicUZKbU9zZFFGYjFnc3o4Vk9DTjlaVzhKRW4xMjZiNTdjMElFTlo4dUFlTjVmUi1RT3RFdkFSTS1TX3ZkNTIyNHVRaVdqX2R6MGg1VnVmRmdiNzhSeTJOWGtldW1OX0dtYk5BQUJJSzBrcUdEMDQ0SFQ4ZWg5M3JxQjZ0aXE2WFJR?oc=5",
-   "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcUY3OWIwVzBja3NKTy1UZk5LLVRJZU9Eejk5M3RDR0tzeTBUV0Y4UU9NWmhoRDh4X1JDZHJLc2JzTWREcGd0eDVqWFVEeVF4YXZxSmNlM0ZFd1FMZ3dCamxlQVdlaHN0MzMwZ3UtZ1l1bVRiLWRwZHdfNFRnekoxYkZTMk9oZWZDaG5ON0FfTFAtck1MTzRhWEQtTjlvNGtIN2Vyd1Z2bkRvTDJZbkxWOFQyR2ZrdXpqSnNNZV9LY0M?oc=5",
-   "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdXZfSFpJOFBIamd0RWp0cnZjVGNfQ1l3TTk5NEdVRWFGdlEtdEV4Q2E3TTYtYkVncmhVNGVXRGxwa2JlTnk5d2JrbHAzTU1WQ3QzLV9RNXRDZmI4RWMydkNIU3FUMFRlaVlndkZvb0doN25kTkl4cWtldGNvZXRNLUo4OWZwVDdiSzRTY25aWjdXd25KcnBpOUF2ZVZlWmkwWUF6QzFabjR3cHZrR3Q3NGxHMjg5WXdTMWdWYW5WcmRoZTdldWd6cGlyMA?oc=5"
-  ],
-  "titles": [
-   "arkema obtains validation from sbti services for its new climate targets for 2035 and net zero by 2050",
-   "artificial intelligence and environmental sustainability in nigerian small and medium enterprises a mixed method review",
-   "brazil publishes first global roadmap for phasing out fossil fuels",
-   "brazil wraps up cop30 with fossil fuel forest roadmaps urging shift from talks to action",
-   "china s vast battery industry runs on nickel now supplies are being disrupted",
-   "clean energy is going to win out permitting bill tests greens faith",
-   "comparative assessment of machine learning models for drilling parameter optimization in offshore wells",
-   "cop31 summit 2026 dates venue agenda and key issues explained",
-   "dksh ties 122m ocbc loan to science based emissions targets",
-   "empirical study of padding methods and resource efficiency in replay based class incremental continual learning for variable length time series",
-   "green ai for telehealth",
-   "intelligent energy management of a novel non isolated bidirectional dual input single output converter for electric vehicle applications",
-   "yse students head to cop31"
-  ]
- },
  "2026-11-05": {
   "urls": [
    "https://doi.org/10.1177/20594364261499902",
@@ -399,6 +367,35 @@
    "how cop31 fell short on easing access to finance for vulnerable nations",
    "nonlinear radiative heat transference in a t shaped porous fin saturated with go mos2 h2o hybrid nanofluid effects of temperature dependent thermal conductivity and humidity ratio linearization",
    "saudi and middle east green initiatives aligning corporate net zero plans with the 2060 target"
+  ]
+ },
+ "2026-11-28": {
+  "urls": [
+   "https://doi.org/10.1038/s41598-026-82684-3",
+   "https://doi.org/10.1108/jgr-02-2025-0032",
+   "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd0RFWFlSTWRJNl93TFE5RHg0MHU1TzFvT3JxQjRSTTNmTDNCQVk1UXllY2ozSVBvN0pWMEl2OGlKWDAycEFFNF9lYmxxMDUyMEZvdkthQjVhMlBYSHdsZEZvN3RUcl9lcFFPZW9KU2VYWktZb01mRVNrTnBiUENzTXQ4VU5jSWIyd3c?oc=5",
+   "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaDhtSlRYblpMWGxQYVpDQ05GUmZZbkVVNXNNbW5YTkkwMmZTMFMxVTVqN2tQU2FpVklHWW1yWXN0Z3MyRHdiN1ZKb1pPOUR4dUo2NWN3SWxPYVJXQ09qek44NG9KbnF1eGlKdmhLMjBXMEREalVhLTl1UkQ3Z1V1bTV6VzRINjlzTzhSRllIWQ?oc=5",
+   "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUllMTnloV1g1VE5tRXhzUDljbVBUTGpGQndmZ1lBVzZaUGhHT29SS1JZY0dqMHpBZmZEdG5sLUJpd2hCTkpjWVF1YXltWHBPNk1GTUZtRm1TblljZHVTUVB4Njk4Nm1HMEs2dUIxOXhMUFhtejJzUUdaVXh5UXNKTFBuWDNIaEtmWW94T3dtZTlQZw?oc=5",
+   "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR2hQRnVZR3otdGNfUWxwNDJ1dEE4TlBxcXFZNk14RzRaOFpjS01tbVA4MUhnOEJBaFVVNWNjTTVvWE5rWTZDcGFXZzhNbF9zcFRFWWhSWUd3elh0dUpyTU5LQkFDeFI2bHVMaGd0eFA0QkdlSVE3Q2dEMFphcm9ZU3lzQXNzWG9STldZckFnNGJMUTdBa09XNUEweDg?oc=5",
+   "https://news.google.com/rss/articles/CBMiowFBVV95cUxONzBzODFBb2hnWlF3N0VOU1FobmV1Qi1nOGtuSF9wbkplQ050TWJzODF2U19iVEIxbFhxUzFuRFZ0Rmp5bmx1eTNtVUhmRkFhVXdhTDJkc242VmJ6eXN1WDVoc0psZnoyNkxRUFFUUmNyUHA4OS1aZ2N6SG1TcDBYREhIajREQkNWb0lzM3B3MkdJYlVyaHlhOWxaSkVJTjhNaHU4?oc=5",
+   "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYzBBSHFJSGFvOXlETXlRMjRDdTlSOE5VZU12NlNPMXdOejVIRTZJdWRFQ1pleUhlaUlVaktjdjhPa3Y0OTY2X3IyNU5xbjNDa0o0dEpTeVk0VUhJcnNRbzNUMDN6eXNtTVFDZFBOVkNJX2d6OWY3cEU4OHpPT3RWX1pwNUwwN0MyZzBTd0pQUWRMSjhmRW9OTlN3Q3pPRE5KVzc5bVJ3?oc=5",
+   "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdDVRNGJKZldvZVltcjA2YWpvRC1MbDJGNndmcUlHTGtxc19SZ3ZGYW5XbXNNb1RJdGtyZW9tVlFXelVENk1xN3BoV3k2ZjhoXy1NRnR0eWJ6cVpCcGZKQTdoVld3Q2xGQmVNMlk2dTJrRGZibEZtQXBudnFPRkoyS0lvN05oQjZWOE45WVRnYVh5dlRlekV0RGpmaXdoZktfeTc1VG03WGZMVFYw?oc=5",
+   "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQW0wSnpQVFk0Y2l6VDdaM2RZbzN6TjJud1hXZWpZQ2JQMDBVZjU4Ulllbi1yYjJySWZqQ1NhSU9oZ2tNVWNzYzhVVVFLbDdINTNnRl9qQV9GZ0xiR2xaV3V3NjJqbUwzczhCU3NYUHVTbjVpemkxTVozVzNJbVdZWXYzcENmai1RYVNsZUZSdHBhUDBHd1I1NXlmS3NCTGdYdHkySDlhQWp0aGhnQkx6S3NB?oc=5",
+   "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNTlSZlFNblBoX1RmckVFT0RJY1YyLXVSWkVnTmhzYWVUWml0NnJxZ1BTVUVjc1pyS3NjelNicTVjX1piMnBoWkxmRnd3TDBLdDQ3QlBFUjJEcXJFMGlfeUJGeFNyb2w2UEdTekZVeENFTG4zTy0ydGFLTXJkNGxRcEhHV25sS3lvY1A2R2VBT00wQzE1YWdBOXgxSG1uTl9aSnpVSE1wVF9yeDFJVkFLYTJLSXdXclk?oc=5"
+  ],
+  "titles": [
+   "argent energy s climate targets receive sbti validation",
+   "asean carbon markets from cop29 to cop31",
+   "china s total installed solar wind capacity tops 2 tw at end oct",
+   "cleantech solar signs mou for investment to develop 1 1 gw of renewable energy in tamil nadu",
+   "climate informed ai delivers 24 hour early warning for off grid mountain hydropower",
+   "climate talks imploded but the age of electricity rolls on energy chief says",
+   "cop31 post mortem lessons from a failed summit",
+   "economic efficiency and climate mitigation of large language models depend on different levers",
+   "internalising externalities through global technologies an information systems based extension of rbv and cbv",
+   "jetson edge ai platform benchmarks reveal agricultural model efficiency depends on workload",
+   "scope 3 emissions explained the 15 categories the mandates and the supplier data problem",
+   "turkey spent nearly 700 million to host failed climate summit"
   ]
  }
 }
