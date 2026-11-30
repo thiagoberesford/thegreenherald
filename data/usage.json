@@ -236,5 +236,12 @@
   "total_tokens": 6673,
   "wh": 3.34,
   "gco2e": 0.83
+ },
+ "2026-11-30": {
+  "prompt_tokens": 2577,
+  "completion_tokens": 2240,
+  "total_tokens": 4817,
+  "wh": 2.41,
+  "gco2e": 0.6
  }
 }

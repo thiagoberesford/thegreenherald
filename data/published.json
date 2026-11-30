@@ -1,39 +1,4 @@
 {
- "2026-11-06": {
-  "urls": [
-   "https://doi.org/10.1109/TCAD.2026.3667088",
-   "https://doi.org/10.1145/3799682.3839283",
-   "https://doi.org/10.2118/235500-ms",
-   "https://doi.org/10.22214/ijraset.2026.85249",
-   "https://doi.org/10.26562/irjcs.2026.v1310.02",
-   "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNDc1cTJySWN0ZHBZbU83RkQ4Zi10OTJYWjdjbUdicVVwTnlkbmplb29YZmp0Vl9QMEFvRzRMTEQyNlMzN0RnR3NhUEJIUzE5YzQ2Tml3aHFadkVNWDZvTkRoUmF6eHRxSDBic09HUlpSU3o5amlHYXFZMjg2SHBvWnNDeENMRWlja3ZSb0Q4ZVNtZmkxYWtDekpmaTlrd2oyZjZwSVQtNE56SnRZVkpSRDA4SU1xRmtMcllJMlhWUVQtOUk0UmFyWHVwWXNiNjdNVnl5QmVyNHBfeG0yVUtpbzRMbXNBV03SAewBQVVfeXFMUGw2djN0TWJLNGZhcGdUOVJrSWVKNk1aOXltYi1rQzJscVVqdVZzejIwUjRRNEY1VUpvd05WRG1PS2loSVJLNEdPT3h2bzN5ZE44ZzBjTkZlYTF4NVd6N0Vxc1kwVnRmQ0NrWWU0UXZ6ZDRjbEZzQ0FnZUh0WWR6X1VjZDJTcElIcmZSNk8tRmRUY2FLSTNlMzBfUmRSSE5HOXlvbDBhcUJXdldHTWt6cnRidE15TDFmck9Ja3VURFQ4OEdPLXdwZzRHc3Jya1JrZ0U1d2E1TDhLeWxrRW1nZWtzREg3YXVYcDhZY3Q?oc=5",
-   "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMnJPV09oV1ZqWDBoY0I0bTdvVTZxR25sVmhUXzRQQWtzRkt6WE5GT0o2STYwMUg2U2dQVnVCTGlMNlpfQmVRSEVYWXdJNkJZUFB0a29LWjNRN2VMN015YUlTa2xpYTBzRExPbWlBNmUwc0NpSTc1QUxHRnFYMF9kWTZUX1B0S0VEVXFhdS1ZVQ?oc=5",
-   "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLXJYN3N3MW9qR1ZTQjg2N3RRSWo2bUxHdTRxTnpqazR1SnY0MVQzOG44dGpJYVE4MmlMdHZkMGwxZ3p3ZXNzanFPNWtrSVJ1NkJhZVI2TDBHVWF6S3ZzUnNEQ1JXc3N6bUM3MFpDYlRyN0FJUXBWS3phZkdRQ3oxUHJmdDBiQ0dKdFNRazBYbm4?oc=5",
-   "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT1ZLaTNObnJEWHJobDdVVE9hajhmZHo4djVPeVRqQkRNdHNaZ1FCNVN5dXNYU2tqVi1fUFlGdk9uT1hKMzJVLW5LclR2dDZzR05zak1veXMySmdsUHZGZ3pPVFZkbFdXVWhTeVcxeUZvdVVWQTUxU3BBRzRZNkhmMmlCdnJFVGF2MmpuS1FfckFxLXhuLWc?oc=5",
-   "https://news.google.com/rss/articles/CBMimgFBVV95cUxONUE2MWxfRklQSGhIaTQyT0xuRkJwRmgyWGVUUnJQMk9GNDJ2SGJBeW5SYjlpWGxFaUJNMDU4c21obmswdzhYQlEwYl93MDBVckVUUU8zUTRUNW03R0JNMkpReXVqZXZ6OERFTldkZW94ZDk0WDVaOUczM0g3NEhaZTZ4WTFsZEFMeDBUakRjVUVVbmI4WE0wUmtR?oc=5",
-   "https://news.google.com/rss/articles/CBMingFBVV95cUxOWUhQdmhSZ1ZpM1FTM0ZWd09xUWkydDRnUDBzRGxHcHo3cXFJNE16VWVSVS1uY3VfV3BHcGNLY1lITDF6Q25JdlRRM2tNZEtUQW1pWC1BMkJMUDBTemZFZS1kZklPczU0VkFaR0wxc0dMLTdmMU4xS1lzUV9FclZDM1AwV1FKWFhwX3NieFpGamlSLXNraUtXSThOLVRWQQ?oc=5",
-   "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUzJtbVRBM1JIdTFkWGpXa2hsaEk0WkM3YjRNT1diTXRYQ3pPbEZFSWNDN3VjMDlscU9NZGhOSnBmU0c0d044MnFUV3hlOE95d3VFQjA5VjZiQzdkTGR1a3J6b1FEOFltZ0FMRjM1QU5zQmhtRElrcFppYUprSENpTThaZGw3QmNjM19xdm5Dek9ZZGVUMk10NjdjaWdoQkJLQkFVV3JR?oc=5",
-   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcXBUUHEzWC05bHA0Qy00V3ItcmktMUxDRVp2SVdpSkZYVGtZalJIUlhWQ3owSERHTXY3Q25UWXdwako4UXNUeGVlT2k0ZTlRcWQ5bVR6V3ZNcFdqTUpCMXQ2Y3cxdnNXdmphYjl4V1hNMTJENTVBd20xdHFvZWkwUWd5Q1lSN2EzTHprZ1l4OUpDeXR5TWtRYmNTeldGbm1sS0w2a3FYMDl4Zw?oc=5",
-   "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV1FDcGRveUtTZWZUaFlMMVJQU1N6aHRQSmt1R09ZaHRGbzRzTHlqemxoTkY0Z1JUY1VIMExySm82WTczM1RZZjN1d05ra09odFdaTm9QbGxwRWZybDg1V196TzhmRjhNdzhpS3I3U0szMXI5ZG5oTGZqT0JvRzhvZHZNRDAzRC0wZDJ5Q0JGbEc0VHllTy1Ra013bjdWLUo0bG9iRW5TNmx3MHBiZkJHLTZBWQ?oc=5"
-  ],
-  "titles": [
-   "a novel grid based reconfigurable strong puf architecture integrated with mram resilient to learning based inference",
-   "an adaptive federated learning model for fault detection and node reuse using deep learning mechanism in wireless sensor networks",
-   "beyond solar and wind israel promotes geothermal energy",
-   "cop31 climate summit",
-   "cop31 negotiators race to shape the final climate texts",
-   "exosens climate targets validated by the science based targets initiative",
-   "global climate policy progress stalls emissions targets slip further out of reach",
-   "green ai grounding research on energy and resource efficient networks for sustainable ai",
-   "numerical analysis applications in improving engineering models",
-   "openai pledges to cover data center power costs after worker backlash",
-   "oregon s billion dollar climate lawsuit takes a step toward trial",
-   "rezolv strikes major solar wind ppa in romania with ahold delhaize",
-   "tech enabled recruitment architecture for the digital energy workforce",
-   "turkey showcases renewables surge but leaves coal intact",
-   "virtual power plants can cushion grid strain if ai boom collapses"
-  ]
- },
  "2026-11-08": {
   "urls": [
    "https://doi.org/10.1177/08404704261501131",
@@ -390,6 +355,24 @@
    "earthna bags green apple award",
    "hybrid renewable systems could cut on site green hydrogen emissions by 99 percent",
    "i have been a climate negotiator cops are becoming an annual circus"
+  ]
+ },
+ "2026-11-30": {
+  "urls": [
+   "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vX2R5Y1IxUElNZ19lOHB4WkI0Qjh2MnIzc0ZkY19xaWRZWHYyblRHNElkVGtZaXFIUDBkbHFGOWFGNWpLZkRzYzJiNDZEUl92SFpNN1pnX1ZtNF92MXJSYkliZHV0bnpQRUhTcS10MDlJX29KNjFRRnYwckc?oc=5",
+   "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN0x0OUZlTXpmdWZJTG1mbldlOVU2QnhiVVdXVWd4MXA4TW9EQkQzclcwWlYwcDBHdnJWNlBjc2wycWJGSF9xb0ZfLTNRNlRfWEVEaGUtNmpxd3hxbGxtdnNXek8tQmxVRFZwOXZ1RkhjU0FJZnkxS0E0bVN0MnVidWZaWEc2bnZ6MEZidEN6NjRvQQ?oc=5",
+   "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcUdhaWgyOUFEc2pKTmFtMkpMM0lSVHdIVjNiX0VEVndnMDJlRHI5dWdkUTJXdHdpVDdRU1Rlbjc2TlRLUVFJZG1xZ1pXUGpCUkx2WWlDYW1QcXJTeUxhYk9FblhyV0QzUVJXQWhkNlNtZk0wRnI3Nk5BaEs3ZEkyMDN4RTRKRnJNdExmelBBZUZXbmhpYjd3X0FiWHphVHFXdnFhMDZn?oc=5",
+   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY2lEcEhrUTdxV3VoeHpNS0RZUFpZOEtUOUk5elZRVE9WQTVDeFNwUnQ2NnZaRFdlUV9wazBpUWxwTzJKeW5yc0Q5TXdEOTl4UzFDWEdMNFZxamxhVEhEbS01dDNJX21ZTkhXOG5rU0xMS0VDZnlEM3Fjd1lZeUZWMDBqTW1yaGE2SlRLZEZyaUc2ZDRCVWxMdHB6UmFheUhaM0tGLTk3Mkw2VXM?oc=5",
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcDNzQldUZlF4TVlRdC1WaHE2Qmt5el9Fc2tGY054TnIwbnJfa1VNZUo2Z0JvZzB0UnZ5SEg0QmNIZnR1NE01bmp0Z0FVUjNuTUh6WjdPZGk1OGZqSGZTQ3V6VEp0Q19TUTl2c2FuTzNZR1Y5RkpDVnlNVHdqRVF5MGJoRTNOd0M2Nzkzby1pdUNXVnNINXd1RHpvRUVtQ0tkMUQwMEdHWkFNTmV4a2VXVG1aZzNHUQ?oc=5",
+   "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS3ByXzlPOUM2dzRHMms2WnN4YTFPSjJmYXdaNnBqSkU1R2E2c05nTnNOUlo2OWRzREZudS1hU2E5U1NIbU9OQkltZkM2WTl6Z2pSemIxanptY01ZLTZSZDVEbG5kQTRVdVRXM0QySjZtTmZveG5UeGhGYzRWQ1BRREpvLS1Sc3BBejVmSGVndUswdVp5dmxJa2pHd3dwYURnckZqV3ZLdUpWRjBmbVFRQVFTVDRmdlV3RksxVHhR?oc=5"
+  ],
+  "titles": [
+   "big tech s nuclear powered data centres fail to win market trust",
+   "brazil s solar wind ambitions hit the curtailment wall",
+   "cop31 collapse exposes deep divisions over fossil fuels and climate finance",
+   "egypt partners with china to build local ev battery and tyre plants",
+   "why catl remains the automotive battery powerhouse",
+   "wind solar and batteries capacity factor and 24 7 power"
   ]
  }
 }
