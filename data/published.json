@@ -1,32 +1,4 @@
 {
- "2026-11-09": {
-  "urls": [
-   "https://doi.org/10.2118/235500-ms",
-   "https://doi.org/10.2118/236311-ms",
-   "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYnYwWHdnUzU5dDZNemhBRFUzWENqX3hPXzF0dmlxMjVXa2tqaGdhSzkwbG5sNVQ5ZFc2cDNTZ3QxM2dzR0h4WUhoQ1BlS0E5bm5WU3c3TkxzSXV3QzBpWERvLURPalBvbVNUMVdLUHBndGNrcDlEbUlZemcwbFNOU3AyZUc2aFY0Zm5WTDdyazI5ZS04ay0wT0g3MlBYeFc3TEZoSUlJZXRzVmtzcERENzZldHZsMWdMNm1jNWRvWEdYYzNrNjR6TzF0LUxtUlZ2YkI1TURvYnRjcWFwRmcyLVRUMm1lOFdLNWw0?oc=5",
-   "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LTWpLTkZ0UWxqZ2NwbFhhMDlnRG0ycHlxdmdzYWNMOTJDUndtM0lQUFIyTWR1OTBleXVlQTlpcTBvVlpvM0dZNlZ2UVhkaEJJQlZuMmt3TUdPcHRjVElsNXVBVVNFaHhUQ2NVWGZXM1hJbGtsYm5F?oc=5",
-   "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVG11U3owQkxYMWp2TjMwYkNFT3F3TGVSRUptTnlWcDZGRVp3dFRJUk5OcDRpS0dXVi01Zzk1S2Z5cmlOWVFvMG9FbjdDWFBYaHJuNWJmRzRSNkJTempzRmlvWWllNkdOOUFTTGxyVVc1eEtpcXFORVkxRkRYbTR1MVFFeF8?oc=5",
-   "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSlM1QzE5aVhWcTBhTEhvZWh6UlNkVVVJYXlaTkNCMUJkNnFmMllZZmZwYy1KYnY1OEgwWENSRjhtVmJQc2VrMDR0a0tqczM4MmRWblZleXlad0l2R0ViSFR0ckZXOU40LWphVVBCdUJ2dnhya2VsbXlyNUd6OEJ2OXBSRnBjVmpVU3Iza0tmUFgweEFDakQ1UjZidFF6LVV5YlE?oc=5",
-   "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRHpVdTMzMXhjQ1JhckhrbWFPRFdLUE5ub05DY3hVUWNWd2JrRWZGc0NDdFU4RzVDalBpTzlzQlRTbVRvWXVyWkJvX0NOVEVjTkN5dnFnaDdwQ2hManJBcEVMcjVLeEk4d3F0OUZVbzVvUUVlT1Y0LUtUODY5WnloUWZreC0xdExZNEdRYTZzbkdUaTQwdHlZeDgySVlHdnMwVXdHSm1WWEptcHJiNHc4YQ?oc=5",
-   "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOXhMdlZ0VlhiVGluWmFfQ1llRFBBUVlYNE52bDFMTVdEb0FYTUFILWVCMTZRR3lwejZCcjdiZjdfWEcxeFNVSXFWSzZTRUcxRWZ2X3Jwc1J5WndBRlAxRjlXQm52YU0wek14T05NZU15Q3N5SDR4NG9XdkN6ZTBuVXhta0hRaTY3VWgyYy1USnNvRVhkM3ZtQkNaWGtqRXdfVHV0bjZUa18xdmVrbXFPZg?oc=5",
-   "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNG5EYWpyMmdRNjFiczRIWWJsVDRkN1lHM0tidG9SQ25oallJSEF4dkhZVWVWYU9PaVJ6YVJQNmlWTGVObEZVb3FyUzFKWEtjNE8wWGFuc0g2dTRsa0pDODRXY2JwTmdOLVpTc3ZvejZZa1U3X1dhbV9KakR0SG1ObER0aWpEajBELVphVG1RTW1sSVFGTzMyX3dpa1puV3hNaTRmdmpncDVWa1Z3SVI0VGtTZw?oc=5",
-   "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR0J3c1pJY1BmeElpVnZwcGNQUzdPNEtBU1ZTRFI5M2wwMjNRWWNDbC1nNTBiYmU0UFhTb0kxVExPWWFzelJUSUo3NTZQY1Z1bHR6Q2dqcUNjWlN4ZEViejdzNUFlM29nYnRidTN2bVNlTFExMlVldGVJMlpoZE5CZnJYTWFSZjZhenRoRzQ5YUlvTjVuQjRuSEpJMDlCbGFybnlDUkU3UmY2RkpYQlhhb1lqdlg?oc=5",
-   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdWgweGdNQVBrdDBXWXlSYkg1YUprX2E4ZXdwekVMd3k3T29kX21UNnAydGl4WnVXazFGcm9EcmFFcU5NaFh1cGpodXNCX2RZOEtZSVk3aVZ6LWE2ZGx5aHZPakFCNkY5WFlJYWpUejc3dUtLWEM3TUJ2QmZKQ2NITWluTWMweFNqUDR2bDFER1Y2NFFrbW9fZFJmR3Fka0pCY2szNURhQ1E4aWZ5aW5hTkRwM3ZnMEQyMkRV0gHAAUFVX3lxTE5NMkRwNW84cWJqbHpQcTlnb3I1UGRoVU9VRDlLSHhkM3ljRUZSUWJWOF9yN2stQVd2bWtGNmprMkN1c0JmS283VzRGY01PVXlQc2ZGZUV2ZzBJTjdKYXJoTi1odS04ellILVVhMGR2UTVOMEZVbXhOV1lFRk9iLUZqa2VFc0dvdkxnLXhIWVV4LUZpaV91b0x3cWJXOVQ0ZEltRXVmS1RtREZkay1fVXRnaWFuRFVPSVdqLWVsWkJuZA?oc=5"
-  ],
-  "titles": [
-   "australia s climate minister is about to walk a diplomatic tightrope at cop31",
-   "cop31 memo schedule organization and key issues at the antalya climate conference",
-   "cop31 summit leaders urge world to move faster on climate",
-   "cop31 to begin today food farming health in focus on day 1 of climate summit",
-   "germany coordinates renewables hydrogen and grid storage for low carbon energy transition",
-   "hybrid renewable energy systems offer viable pathway for somalia power grid",
-   "tech enabled recruitment architecture for the digital energy workforce",
-   "terrible backdrop looms over un climate summit in turkey",
-   "user centric tool hyift and explainable nature inspired machine learning techniques for modeling interfacial phenomena in h2 systems implications for underground storage of h2 and cushion gases",
-   "why the iran war has spurred both clean energy and fossil fuels",
-   "wind of change laos project shows promise of connecting southeast asia to green power"
-  ]
- },
  "2026-11-10": {
   "urls": [
    "https://doi.org/10.1038/s43588-026-01075-w",
@@ -379,6 +351,32 @@
    "trump s new energy law will give us renewables a major boost",
    "un climate science report timing dispute",
    "un climate science reports remain mired in fight over timing"
+  ]
+ },
+ "2026-12-06": {
+  "urls": [
+   "https://doi.org/10.1063/5.0353017",
+   "https://doi.org/10.1109/TEC.2026.3726947",
+   "https://doi.org/10.11591/ijape.v15.i4.pp1541-1554",
+   "https://doi.org/10.31875/2755-8398.2026.02.10",
+   "https://doi.org/10.64455/xmma0039",
+   "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOYlJZWm9PZGdrTE1yUkVfSDRMYUZsSF9rcnhZSDhRTTBTUlRHNFhwQ0gzdTdrS1pxNzFZSWFUTzEyaWNKYndvTmYxNG9aYkV3dkRMM3ZEanV2SUFLbmdodWlvVHVGaF9xV1FXMEl3ZlQxYUlsWEprdGtnd3psY0dnaC1yVkphVDhyU09iaV84aDQtaFh5NDVQZzdDRDRsUE9jMFd1cTdDMVhzMWNHRnIyVWpoanRxTTdZNldTeDAwcHE5NmNPRWdqR0prSHE4Z09nSUlRbE9mZ3E0MEd0OUZwc2lqRlMxUXJCcWY2R3ZIUjF3OGlGaXZPTV81cFRHaWQtb2JubURGT1dfYUlVY1hUUlBXaWlMc0tURHBtdmM1WmEyb18ya05oc0ZjN1RIaTBfZ2R1SnFJUUY2ckxldzRkZWROT3FIRWcxQUk2YXA5UjBDaWhUVXJ4VnYwTTBzWDQ?oc=5",
+   "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPS3lnbElPaVltZHROSzFVZlM4N21ONUxjOTMtS2dpaXRZU0JwY2xRT1BWOFpzOVI1dWJ1WlF5dTNoMzdpWEh5bFlYUnladEVEQ2ZpNjVjR1IweGZUTXhLWXY4SV92VndaRTE4aVAwb3ZzM0tEQWVqWlRZOVVCYnBLQ1lFekZoWjdwckE0MW91WDBYWlBoN2J4QU9iYWNnQmVEWTF2UjA4SERCZGo3eTc4WnZwUzRlakswcjNtTkNmbjBwWWFMbTI2S2x2ZnJUU1B3bG0xODQ1T25fODFKZ1pKdkQxUUxXWEwzcld2azBETUdaaG8?oc=5",
+   "https://news.google.com/rss/articles/CBMibkFVX3lxTE96bkRzNk5fNURZMERSWmJxVmdxcmdhQk52clM1eGZKbGQ4U0MwYzc3M24wQ0UxZHZwV2tHQ2VKOTU0Q2ZfWkpjUm5hY2ZBZXNPWXdjTnU0bkRkbTdiaXAzaUdRb2hBc3YxQVRiNFZ3?oc=5",
+   "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbU5uWFE2alliSG4ycGdMOE5ZUlNYRndxelBzbG52UlRJNm1HelNkbGNHSW5RTXR1MTBuVWEza0RNMklNazRhbjNadVJjY1VibmUxS29adndiTWZPWlRwYmEySnlmMnphWm12bUZzLThtellZcmhac2NiN1ZteURJU3lDaGhXaFZXSzlkZjdjeS1pZlhDTTRWajhIS0jSAaIBQVVfeXFMUDg0VFZkaTd2d2trTzF1cjFuRlNSVTJtUFd6a3Q1WFVUNnc1QkFFeUxVX3N5YjlQeUZPSmtaVnBTeXFCbWoyYnV0SW5XbldNWDU2OW0yVHR4d19yLWdBVllrMWpKcmFRRnlMZlFNVWMyN091bnRqVjZhQTg2MFR3X0tJbFlMM25JaDY0c3hQS2VjLUV5dURfN1F4bk5aU3JtZ25R?oc=5",
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMGNWd1hLeTVRcEJheEpMeEFqZXFia3MzNk9ZTzJiOWJXWktqYTlYS2VqN3otMGlmb2F3eFJvVjhoUjl1LXFYQTQwYkloclpTeUlJTUhBNW5CMm51VTc0MVJGa1h1MlF4NFFYMjFnRXVjcDI3Sm9yNExMaUg5WFRQSUlULUxQU25lOWVvSWpCRUlYM2p5al93QjlObU9yeWkxdm45b0NiRlUzQQ?oc=5"
+  ],
+  "titles": [
+   "climate change and artificial intelligence in healthcare",
+   "commentary the collapse of climate summit is good news",
+   "enabling restricted boltzmann machines with enhanced spin orbit torque efficiency in pt based magnetic multilayers",
+   "how ai and spatial digital twins redefine insurtech scalability and risk resilience a fintech perspective on catastrophe risk",
+   "machine learning based predictive analysis for battery health management in electric vehicles",
+   "open circuit fault diagnosis of five phase permanent magnet fault tolerant motor system based on model data hybrid drive",
+   "review examines ai driven solar storage and smart grids for carbon neutral energy",
+   "swiss court admits indonesian fishers climate lawsuit against holcim",
+   "us agriculture industry at risk as drought conditions worsen",
+   "will a new era open for ev batteries"
   ]
  }
 }
